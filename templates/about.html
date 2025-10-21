@@ -1,0 +1,84 @@
+{%extends 'base.html'%}
+
+{%block content%}
+
+<style>
+    .container-2 {
+        height: 650px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .card-1 {
+        background: transparent;
+        width: 69%;
+        height: 200px;
+        box-shadow: 0px 3px 6px #000000a9;
+        border-radius: 10px;
+        border-bottom: 7px solid #acacac;
+
+
+    }
+
+    .card-1:hover {
+        outline: 3px solid #091158;
+        border-bottom: 8px solid #091158;
+        box-shadow: 0px 3px 6px #000000cb;
+
+
+    }
+
+    .card-1 h3 {
+        background-color: #040b4d;
+        border-radius: 10px;
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 0px;
+        font-size: 25px;
+        text-align: center;
+        line-height: 45px;
+        color: #ffffff;
+        text-transform: uppercase;
+        border-bottom: 2px solid #091158;
+
+    }
+
+    .fa-user {
+        font-size: 25px;
+    }
+
+    .about {
+        color: black;
+        margin: 20px auto;
+        margin-left: 10px;
+        font-size: 20px;
+        line-height: 30px;
+
+        font-weight: 500;
+        font-family: sans-serif;
+    }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+    integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<div class="container-2">
+    <div class="card-1">
+        <h3><i class="fa-solid fa-user"></i> About Us</h3>
+
+        <p class="about">Aspiring Full Stack Developer with skills in Python, Flask, and modern front-end
+            technologies.Passionate about building scalable, user-friendly applications and eager to contribute to
+            innovative
+            projects while strengthening technical expertise.</p>
+
+
+
+    </div>
+
+
+</div>
+
+
+{%endblock%}

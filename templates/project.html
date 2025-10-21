@@ -1,0 +1,143 @@
+{%extends 'base.html'%} {%block content%}
+
+<style>
+    .container-4 {
+        height: 650px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .card {
+        background: transparent;
+        width: 260px;
+        height: 150px;
+        box-shadow: 0px 3px 6px #000000a9;
+        border-radius: 10px;
+        border-bottom: 7px solid #b6b6b9ff;
+    }
+
+    .card:hover {
+        outline: 3px solid #091158;
+        border-bottom: 8px solid #091158;
+        box-shadow: 0px 3px 6px #000000cb;
+    }
+
+    .card h3 {
+        text-align: center;
+        line-height: 40px;
+        color: #091158;
+        text-transform: uppercase;
+    }
+
+    .icons {
+        font-size: 35px;
+        text-align: center;
+        line-height: 100px;
+    }
+
+    .fa-html5 {
+        color: red;
+    }
+
+    .fa-css3-alt {
+        color: blue;
+    }
+
+    .fa-bootstrap {
+        color: rgb(164, 66, 255);
+    }
+
+    .fa-js {
+        color: rgba(255, 255, 31, 0.973);
+    }
+
+    .fa-react {
+        color: aqua;
+    }
+
+    .fa-python {
+        background: linear-gradient(to right, yellow, blue);
+        background-clip: text;
+        color: transparent;
+    }
+
+    .fa-database {
+        color: #4b93ff;
+    }
+
+    h6 {
+        margin-top: -105px;
+        margin-left: 60px;
+        font-size: 27px;
+        font-weight: 700;
+        background: linear-gradient(to right, #7ad7ff, #e050f0);
+        background-clip: text;
+        color: transparent;
+        font-family: "Segoe UI", sans-serif;
+        text-align: center;
+    }
+
+    .icons-1 {
+        height: 150px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+
+    }
+
+    .icons-1 a {
+        text-decoration: none;
+        color: #091158;
+        font-size: 15px;
+        font-family: sans-serif;
+        font-weight: 600;
+        transition: all 0.4s ease;
+    }
+
+    .icons-1 a:hover {
+        border-bottom: 2px solid rgb(8, 8, 121);
+    }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+    integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<div class="container-4">
+    <div class="card">
+        <h3>Zigrock Software</h3>
+        <div class="icons-1">
+            <a href="https://zigrock.netlify.app/" target="_blank"><i class="fa-solid fa-globe"></i> Live Preview </a>
+            <a href="https://github.com/Meesalayugandharnaidu/Corporate-Software-Website.git" download="zigrock"
+                target="_blank"> <i class="fa-brands fa-github"></i>Github </a>
+        </div>
+    </div>
+    <div class="card">
+        <h3>Resturant Website</h3>
+        <div class="icons-1">
+            <a href="https://rest-2003.netlify.app/" target="_blank"><i class="fa-solid fa-globe"></i> Live Preview </a>
+            <a href="https://github.com/Meesalayugandharnaidu/Resturant-Animated-landingpage.git" target="_blank"
+                download="resturan"><i class="fa-brands fa-github"></i> Github</a>
+        </div>
+    </div>
+    <div class="card">
+        <h3>Scroll Animated </h3>
+
+        <div class="icons-1">
+            <a href="https://animal-2003.netlify.app/" target="_blank"><i class="fa-solid fa-globe"></i> Live Preview
+            </a>
+            <a href="https://github.com/Meesalayugandharnaidu/Scroll-Animated-website.git" download="Scroll"
+                target="_blank"><i class="fa-brands fa-github"></i> Github </a>
+        </div>
+    </div>
+</div>
+
+{%endblock%}
+</div>
+</div>
